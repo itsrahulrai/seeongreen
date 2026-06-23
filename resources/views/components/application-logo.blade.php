@@ -1,0 +1,1 @@
+ <img src="{{asset('assets/images/logo.png')}}" alt="Logo" style="width: 120px; height: auto;" class="login-logo">
